@@ -1,6 +1,6 @@
 - CSS / Style Systems / UI frameworks
   - [Options](https://2022.stateofcss.com/en-US/css-frameworks/)
-    - Tailwind
+    - [Tailwind](https://tailwindcss.com/)
     - Bootstrap
     - [Styled Components](https://styled-components.com/)
   - Videos
