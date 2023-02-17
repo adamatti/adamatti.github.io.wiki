@@ -8,5 +8,6 @@
 - React static generators
   - [Options](https://blog.bitsrc.io/7-top-react-static-site-generators-in-2020-5850ae275821)
     - [Nextra](https://nextra.site/)
+    - [Nextjs](https://nextjs.org/)
     - [Gatsby](https://www.gatsbyjs.com/)
     - ~[React-static](https://github.com/react-static/react-static)~ (maintenance mode)
