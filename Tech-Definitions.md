@@ -6,5 +6,6 @@
   - Videos
     - [The Best Of CSS - Tailwind vs MUI vs Bootstrap vs Chakra vs...](https://www.youtube.com/watch?v=CQuTF-bkOgc)
 - React static generators
-  - [Nextra](https://nextra.site/)
-  - [Gatsby](https://www.gatsbyjs.com/)
+  - [Options](https://blog.bitsrc.io/7-top-react-static-site-generators-in-2020-5850ae275821)
+    - [Nextra](https://nextra.site/)
+    - [Gatsby](https://www.gatsbyjs.com/)
