@@ -5,3 +5,6 @@
     - [Styled Components](https://styled-components.com/)
   - Videos
     - [The Best Of CSS - Tailwind vs MUI vs Bootstrap vs Chakra vs...](https://www.youtube.com/watch?v=CQuTF-bkOgc)
+- React static generators
+  - [Nextra](https://nextra.site/)
+  - [Gatsby](https://www.gatsbyjs.com/)
